@@ -465,7 +465,7 @@ Multistate Models
     a competing terminal event, including the proportional means model
     of Ghosh and Lin as a special case, and provides individualized
     prediction of the marginal mean.
-   
+
 Relative Survival
 =================
 
