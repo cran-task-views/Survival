@@ -438,6 +438,11 @@ Multistate Models
     interval-censored competing risks data. The `r pkg("mmcif")` fits 
 	mixed cumulative incidence function models to model within-cluster 
 	dependence of both risk and timing.
+    The `r pkg("wnpmle")` package fits semiparametric transformation
+    models for the cumulative incidence function by weighted nonparametric
+    maximum likelihood, including the Fine and Gray model as a special
+    case, and provides individualized prediction of the cumulative
+    incidence function.
 -   ***Recurrent event data:*** `coxph` from the
     `r pkg("survival")` package can be used to analyse
     recurrent event data. The `cph` function of the
@@ -455,6 +460,11 @@ Multistate Models
     `r pkg("reReg")` package. The
     `r pkg("spef")` package includes functions for fitting
     semiparametric regression models for panel count survival data.
+    The `r pkg("wnpmle")` package fits semiparametric transformation
+    models for the marginal mean of recurrent events in the presence of
+    a competing terminal event, including the proportional means model
+    of Ghosh and Lin as a special case, and provides individualized
+    prediction of the marginal mean.
 
 Relative Survival
 =================
