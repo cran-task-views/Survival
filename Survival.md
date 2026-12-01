@@ -443,7 +443,6 @@ Multistate Models
     maximum likelihood, including the Fine and Gray model as a special
     case, and provides individualized prediction of the cumulative
     incidence function.
-    
     -   ***Recurrent event data:*** `coxph` from the
     `r pkg("survival")` package can be used to analyse
     recurrent event data. The `cph` function of the
